@@ -7426,6 +7426,33 @@
   },
   {
     "65+_driver": false,
+    "alder_district": 6,
+    "at_roadway": "190 W CAPITOL DR",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.9402336,
+      43.089616004
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-15",
+    "distracted": false,
+    "id": "J9L2S26N5B",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "190",
+    "pedestrian": true,
+    "severity": "A",
+    "speeding": false,
+    "teen_driver": true,
+    "total_fatalities": 0,
+    "total_injuries": 1,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
     "alder_district": 1,
     "at_roadway": "N 27TH ST",
     "bike": false,
