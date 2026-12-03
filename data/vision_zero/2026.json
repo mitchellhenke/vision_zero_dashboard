@@ -3943,6 +3943,33 @@
   },
   {
     "65+_driver": false,
+    "alder_district": 4,
+    "at_roadway": "N EDISON ST",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.91269227,
+      43.045707523
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-22",
+    "distracted": false,
+    "id": "J9L1LVN05W",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "W JUNEAU AVE",
+    "pedestrian": true,
+    "severity": "A",
+    "speeding": false,
+    "teen_driver": false,
+    "total_fatalities": 0,
+    "total_injuries": 1,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
     "alder_district": 7,
     "at_roadway": "W AUER AVE",
     "bike": true,
@@ -5586,6 +5613,33 @@
     "teen_driver": false,
     "total_fatalities": 0,
     "total_injuries": 1,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
+    "alder_district": 15,
+    "at_roadway": "N 23RD ST",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.94129935,
+      43.060530333
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-22",
+    "distracted": false,
+    "id": "J9L1TG5WWS",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": true,
+    "on_roadway": "W NORTH AVE",
+    "pedestrian": false,
+    "severity": "A",
+    "speeding": true,
+    "teen_driver": false,
+    "total_fatalities": 0,
+    "total_injuries": 2,
     "year": 2026
   },
   {
