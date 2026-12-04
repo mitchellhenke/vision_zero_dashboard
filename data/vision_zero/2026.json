@@ -568,6 +568,33 @@
   },
   {
     "65+_driver": false,
+    "alder_district": 6,
+    "at_roadway": "E KEEFE AVE",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.90864098,
+      43.08214466
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-24",
+    "distracted": false,
+    "id": "06L2ZPBQ6Q",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "N HUBBARD ST",
+    "pedestrian": true,
+    "severity": "K",
+    "speeding": false,
+    "teen_driver": false,
+    "total_fatalities": 1,
+    "total_injuries": 0,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
     "alder_district": 12,
     "at_roadway": "S 11TH ST",
     "bike": false,
@@ -8475,6 +8502,33 @@
     "teen_driver": false,
     "total_fatalities": 0,
     "total_injuries": 2,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
+    "alder_district": 11,
+    "at_roadway": "W CLEVELAND AVE",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.96774657,
+      42.995658382
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-17",
+    "distracted": false,
+    "id": "J9L2VB3PCD",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "S 43RD ST",
+    "pedestrian": true,
+    "severity": "A",
+    "speeding": false,
+    "teen_driver": false,
+    "total_fatalities": 0,
+    "total_injuries": 1,
     "year": 2026
   },
   {
