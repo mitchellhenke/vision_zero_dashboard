@@ -4564,6 +4564,33 @@
   },
   {
     "65+_driver": false,
+    "alder_district": 7,
+    "at_roadway": "W HAMPTON AVE",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.95954336,
+      43.103618059
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-13",
+    "distracted": false,
+    "id": "J9L1P4K1KT",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "N HOPKINS ST",
+    "pedestrian": false,
+    "severity": "A",
+    "speeding": false,
+    "teen_driver": false,
+    "total_fatalities": 0,
+    "total_injuries": 1,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
     "alder_district": 1,
     "at_roadway": "W VILLARD AVE",
     "bike": false,
@@ -8016,6 +8043,33 @@
     "teen_driver": true,
     "total_fatalities": 0,
     "total_injuries": 4,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
+    "alder_district": 15,
+    "at_roadway": "W LISBON AVE",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.94420996,
+      43.05325736
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-14",
+    "distracted": false,
+    "id": "J9L2TCPTSX",
+    "impaired": true,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "PRIVATE PROPERTY",
+    "pedestrian": false,
+    "severity": "A",
+    "speeding": true,
+    "teen_driver": false,
+    "total_fatalities": 0,
+    "total_injuries": 1,
     "year": 2026
   },
   {
