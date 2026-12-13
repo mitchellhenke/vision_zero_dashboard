@@ -1810,6 +1810,33 @@
   },
   {
     "65+_driver": false,
+    "alder_district": 10,
+    "at_roadway": "059 W NATIONAL AVE",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.97016788,
+      43.021307969
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-12-03",
+    "distracted": false,
+    "id": "1ML1ZKMLWK",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "175 BREWERS BLVD",
+    "pedestrian": true,
+    "severity": "A",
+    "speeding": false,
+    "teen_driver": false,
+    "total_fatalities": 0,
+    "total_injuries": 1,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
     "alder_district": 3,
     "at_roadway": "N OAKLAND AVE",
     "bike": false,
