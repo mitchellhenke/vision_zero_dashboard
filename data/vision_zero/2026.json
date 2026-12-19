@@ -1810,6 +1810,33 @@
   },
   {
     "65+_driver": false,
+    "alder_district": 14,
+    "at_roadway": "E LINCOLN AVE VIADUCT",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.89262643,
+      43.00352723
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-11-09",
+    "distracted": false,
+    "id": "1ML1ZKMLW5",
+    "impaired": false,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "794",
+    "pedestrian": false,
+    "severity": "A",
+    "speeding": true,
+    "teen_driver": true,
+    "total_fatalities": 0,
+    "total_injuries": 1,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
     "alder_district": 10,
     "at_roadway": "059 W NATIONAL AVE",
     "bike": false,
