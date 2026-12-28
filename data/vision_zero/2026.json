@@ -865,6 +865,33 @@
   },
   {
     "65+_driver": false,
+    "alder_district": 4,
+    "at_roadway": "018",
+    "bike": false,
+    "construction_zone": false,
+    "coordinates": [
+      -87.92565962,
+      43.044268684
+    ],
+    "county": "MILWAUKEE",
+    "date": "2026-12-05",
+    "distracted": false,
+    "id": "1ML1L0Q6VL",
+    "impaired": true,
+    "motorcycle": false,
+    "municipality": "MILWAUKEE",
+    "occupant_protection": false,
+    "on_roadway": "043",
+    "pedestrian": false,
+    "severity": "A",
+    "speeding": false,
+    "teen_driver": false,
+    "total_fatalities": 0,
+    "total_injuries": 1,
+    "year": 2026
+  },
+  {
+    "65+_driver": false,
     "alder_district": 10,
     "at_roadway": "175",
     "bike": false,
